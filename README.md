@@ -2,8 +2,7 @@
 
 Delegate read-only text/context tasks to the [OpenCode](https://opencode.ai) CLI agent.
 
-**OpenCode CLI:** https://opencode.ai/docs/cli/
-**Install:** `curl -fsSL https://opencode.ai/install | bash`
+**Docs:** https://opencode.ai/docs/cli/
 
 ## Setup
 
